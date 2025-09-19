@@ -1,0 +1,6 @@
+// Copyright (C) 2025 Mihajlo Ilic and KrowlerTest contributors
+
+#cmakedefine01 KROWLER_VERSION_MAJOR
+#cmakedefine01 KROWLER_VERSION_MINOR
+#cmakedefine01 KROWLER_VERSION_PATCH
+#cmakedefine01 KROWLER_VERSION
